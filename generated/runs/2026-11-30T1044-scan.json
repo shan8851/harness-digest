@@ -1,0 +1,169 @@
+{
+  "summary": "scan · ok · 1m 22s · 10 kept of 33 found · 1.072M in (0.186M cached) · 0.025M out · 23 searches · 0 fetches · quotas met",
+  "id": "2026-11-30T1044-scan",
+  "kind": "scan",
+  "status": "ok",
+  "startedAt": "2026-11-30T10:44:07.169Z",
+  "finishedAt": "2026-11-30T10:45:29.010Z",
+  "lookbackFrom": "2026-11-23T10:18:03.962Z",
+  "quotas": {
+    "met": true,
+    "shortfalls": []
+  },
+  "counts": {
+    "fromSeeds": 18,
+    "fromExplore": 15,
+    "unfetchable": 4,
+    "stale": 6,
+    "judged": 23,
+    "rejected": 13,
+    "kept": 10,
+    "errors": 0,
+    "skippedForLimit": 0
+  },
+  "explore": {
+    "queriesByTheme": {
+      "harness-design": [
+        "tool design for coding agents lessons tool descriptions error messages",
+        "Claude Code skills SKILL.md progressive disclosure my setup December 2026",
+        "agent loop structure plan implement verify ralph loop repo",
+        "context engineering agents compaction long-running tasks handoff notes"
+      ],
+      "verification": [
+        "coding agent proof of work evidence pull request November 2026",
+        "stop hook run tests before agent finishes Claude Code verification",
+        "LLM-as-judge eval pipeline for agents practical walkthrough dev.to",
+        "mutation testing AI-generated tests agents verify reddit hacker news"
+      ],
+      "lighter-review": [
+        "AGENTS.md rules to make AI-generated diffs easier to review",
+        "stacked small commits coding agent reviewable changes workflow",
+        "Hacker News reviewing agent-written code bottleneck how we handle it",
+        "github repo review agent skill code review claude code subagent reviewer",
+        "agent-written PR description evidence reviewer contract \"December 2026\" OR \"November 2026\" review burden agents"
+      ],
+      "non-engineers": [
+        "marketing team Claude Code workflow non-developers setup",
+        "customer support ops agent playbook skills escalation rules how we built",
+        "designers using AI agents design system constraints skill file",
+        "product managers agent workflow spec templates AGENTS.md non-coders",
+        "sales RevOps AI agent workflow verification outputs reddit lessons"
+      ],
+      "real-setups": [
+        "I rebuilt my coding agent harness; what broke and what I changed",
+        "my AGENTS.md after six months of agent failures, December 2026",
+        "dev.to agent workflow lessons learned subagents verification hooks",
+        "github repo my claude code setup dotfiles skills hooks agents walkthrough",
+        "my agent harness postmortem what I changed, December 2026"
+      ]
+    },
+    "retries": 0,
+    "weakestTheme": "non-engineers"
+  },
+  "totals": {
+    "inputTokens": 500775,
+    "outputTokens": 24775,
+    "cacheWriteTokens": 385685,
+    "cacheReadTokens": 185847,
+    "webSearches": 23,
+    "webFetches": 0
+  },
+  "warnings": [],
+  "errors": [],
+  "phases": [
+    {
+      "summary": "seed sweep · code · 4s",
+      "name": "seed sweep",
+      "model": null,
+      "startedAt": "2026-11-30T10:44:07.186Z",
+      "durationSeconds": 3.6,
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": [
+        "18 candidates from 23/23 seeds"
+      ]
+    },
+    {
+      "summary": "explore · sonnet-5-5 · 16s · 0.572M in (0.186M cached) · 0.006M out · 23 searches · 0 fetches",
+      "name": "explore",
+      "model": "claude-sonnet-5-5",
+      "startedAt": "2026-11-30T10:44:10.748Z",
+      "durationSeconds": 16.1,
+      "usage": {
+        "inputTokens": 34,
+        "outputTokens": 6150,
+        "cacheWriteTokens": 385685,
+        "cacheReadTokens": 185847,
+        "webSearches": 23,
+        "webFetches": 0
+      },
+      "notes": [
+        "0 retries"
+      ]
+    },
+    {
+      "summary": "summarise · sonnet-5-5 · 1m 2s · 0.269M in · 0.012M out · 0 searches · 0 fetches",
+      "name": "summarise",
+      "model": "claude-sonnet-5-5",
+      "startedAt": "2026-11-30T10:44:26.843Z",
+      "durationSeconds": 62.2,
+      "usage": {
+        "inputTokens": 269336,
+        "outputTokens": 12169,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": [
+        "https://www.langchain.com/blog/the-agent-lake: revised for \"go deeper if\" is 26 words, max 25",
+        "https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith: revised for \"go deeper if\" is 26 words, max 25",
+        "https://lucumr.pocoo.org/2026/11/28/bob/: revised for idea is 37 words, max 35",
+        "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/: revised for \"go deeper if\" is 26 words, max 25",
+        "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/: page text truncated",
+        "https://github.com/locksmith-hq/locksmith/pull/549: revised for quote not found in page text"
+      ]
+    },
+    {
+      "summary": "judge · opus-5-5 · 1m 2s · 0.231M in · 0.006M out · 0 searches · 0 fetches",
+      "name": "judge",
+      "model": "claude-opus-5-5",
+      "startedAt": "2026-11-30T10:44:26.843Z",
+      "durationSeconds": 62.2,
+      "usage": {
+        "inputTokens": 231405,
+        "outputTokens": 6456,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": []
+    },
+    {
+      "summary": "store · code · 0s",
+      "name": "store",
+      "model": null,
+      "startedAt": "2026-11-30T10:45:29.009Z",
+      "durationSeconds": 0,
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": [
+        "33 added to memory",
+        "10 added to the 2026-11 pool as they passed (7 from explore)"
+      ]
+    }
+  ]
+}
