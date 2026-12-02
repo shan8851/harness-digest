@@ -1,0 +1,77 @@
+{
+  "summary": "monthly · ok · 6s · 0.005M in · 0.000M out · 0 searches · 0 fetches",
+  "id": "2026-12-02T0317-monthly",
+  "kind": "monthly",
+  "status": "ok",
+  "startedAt": "2026-12-02T03:17:44.440Z",
+  "finishedAt": "2026-12-02T03:17:50.058Z",
+  "lookbackFrom": null,
+  "quotas": null,
+  "counts": null,
+  "explore": null,
+  "totals": {
+    "inputTokens": 5111,
+    "outputTokens": 278,
+    "cacheWriteTokens": 0,
+    "cacheReadTokens": 0,
+    "webSearches": 0,
+    "webFetches": 0
+  },
+  "warnings": [],
+  "errors": [],
+  "phases": [
+    {
+      "summary": "same idea · sonnet-5-5 · 3s · 0.004M in · 0.000M out · 0 searches · 0 fetches",
+      "name": "same idea",
+      "model": "claude-sonnet-5-5",
+      "startedAt": "2026-12-02T03:17:44.447Z",
+      "durationSeconds": 3.1,
+      "usage": {
+        "inputTokens": 4066,
+        "outputTokens": 133,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": [
+        "group: Both run a deterministic gate that re-checks an agent PR's claims against the actual commit, using a test that fails before and passes after the fix, before any human review.",
+        "group: Both mine counted agent failure logs on a schedule and turn each repeated cause into an evidence-backed fix (test or harness PR)."
+      ]
+    },
+    {
+      "summary": "intro · sonnet-5-5 · 2s · 0.001M in · 0.000M out · 0 searches · 0 fetches",
+      "name": "intro",
+      "model": "claude-sonnet-5-5",
+      "startedAt": "2026-12-02T03:17:47.538Z",
+      "durationSeconds": 1.8,
+      "usage": {
+        "inputTokens": 1045,
+        "outputTokens": 145,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": []
+    },
+    {
+      "summary": "email · code · 0s",
+      "name": "email",
+      "model": null,
+      "startedAt": "2026-12-02T03:17:49.870Z",
+      "durationSeconds": 0.2,
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": [
+        "sent (Resend id 01a234c2-2b26-72e9-9c92-a88a35eb1b92)"
+      ]
+    }
+  ]
+}
