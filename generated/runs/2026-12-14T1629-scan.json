@@ -1,0 +1,174 @@
+{
+  "summary": "scan · ok · 2m 22s · 21 kept of 62 found · 1.596M in (0.147M cached) · 0.046M out · 23 searches · 0 fetches · quotas met",
+  "id": "2026-12-14T1629-scan",
+  "kind": "scan",
+  "status": "ok",
+  "startedAt": "2026-12-14T16:29:52.516Z",
+  "finishedAt": "2026-12-14T16:32:14.475Z",
+  "lookbackFrom": "2026-12-07T10:39:00.850Z",
+  "quotas": {
+    "met": true,
+    "shortfalls": []
+  },
+  "counts": {
+    "fromSeeds": 47,
+    "fromExplore": 15,
+    "unfetchable": 3,
+    "stale": 7,
+    "judged": 52,
+    "rejected": 31,
+    "kept": 21,
+    "errors": 0,
+    "skippedForLimit": 0
+  },
+  "explore": {
+    "queriesByTheme": {
+      "harness-design": [
+        "progressive disclosure skills SKILL.md design agent December 2026",
+        "tool design for agents fewer tools lessons building coding agent loop",
+        "context engineering compaction long-running agent harness handoff notes",
+        "github repo claude code skills subagents hooks harness template",
+        "I rebuilt my agent skills after they failed; lessons skill descriptions triggering reliably"
+      ],
+      "verification": [
+        "stop hook runs tests before agent can finish, Claude Code verification",
+        "AI agent self-verification loop browser screenshot proof before merge blog",
+        "mutation testing to check AI-written tests are real",
+        "agent writes evidence file PR acceptance criteria verify reviewer reddit hackernews"
+      ],
+      "lighter-review": [
+        "agent-generated pull request evidence contract reviewer",
+        "second agent reviews coding agent output before human review setup",
+        "stacked small commits coding agent make diffs easy to review",
+        "acceptance criteria before agent writes code, CI gates reviewing less code"
+      ],
+      "non-engineers": [
+        "design team AI agent workflow how we built constraints December 2026",
+        "customer support ops agent playbook skills file non-technical team lessons",
+        "marketers using Claude Code agent weekly report workflow setup",
+        "sales operations AI agent harness evals verification non-engineers",
+        "non-technical team Claude skills agent workflow operations \"December 2026\""
+      ],
+      "real-setups": [
+        "my AGENTS.md walkthrough: what I changed after the agent kept breaking things",
+        "dev.to my agentic coding setup subagents hooks skills lessons December 2026",
+        "github repo my dotfiles claude code agent harness config skills hooks",
+        "postmortem: agent deleted or broke, so I added guardrails to my harness",
+        "how we use coding agents on our team: workflow, verification, what failed"
+      ]
+    },
+    "retries": 0,
+    "weakestTheme": "real-setups"
+  },
+  "totals": {
+    "inputTokens": 1094675,
+    "outputTokens": 46392,
+    "cacheWriteTokens": 354774,
+    "cacheReadTokens": 146879,
+    "webSearches": 23,
+    "webFetches": 0
+  },
+  "warnings": [],
+  "errors": [],
+  "phases": [
+    {
+      "summary": "seed sweep · code · 4s",
+      "name": "seed sweep",
+      "model": null,
+      "startedAt": "2026-12-14T16:29:52.542Z",
+      "durationSeconds": 3.5,
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": [
+        "47 candidates from 23/23 seeds"
+      ]
+    },
+    {
+      "summary": "explore · sonnet-5-5 · 19s · 0.502M in (0.147M cached) · 0.007M out · 23 searches · 0 fetches",
+      "name": "explore",
+      "model": "claude-sonnet-5-5",
+      "startedAt": "2026-12-14T16:29:56.070Z",
+      "durationSeconds": 19.3,
+      "usage": {
+        "inputTokens": 34,
+        "outputTokens": 6567,
+        "cacheWriteTokens": 354774,
+        "cacheReadTokens": 146879,
+        "webSearches": 23,
+        "webFetches": 0
+      },
+      "notes": [
+        "0 retries",
+        "non-engineers: 1 submitted URL(s) weren't in any search result; discarded"
+      ]
+    },
+    {
+      "summary": "summarise · sonnet-5-5 · 1m 59s · 0.595M in · 0.028M out · 0 searches · 0 fetches",
+      "name": "summarise",
+      "model": "claude-sonnet-5-5",
+      "startedAt": "2026-12-14T16:30:15.365Z",
+      "durationSeconds": 119.1,
+      "usage": {
+        "inputTokens": 595134,
+        "outputTokens": 27722,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": [
+        "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/: revised for quote is 27 words, max 25",
+        "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/: revised for quote is 27 words, max 25",
+        "https://shopify.engineering/rust: revised for 1 bullet(s) over 25 words",
+        "https://www.langchain.com/blog/langsmith-managed-agents: revised for \"go deeper if\" is 26 words, max 25",
+        "https://www.langchain.com/blog/building-persistent-agents: revised for \"go deeper if\" is 26 words, max 25",
+        "https://simonwillison.net/2026/Dec/7/transcribe-2/: revised for \"go deeper if\" is 26 words, max 25",
+        "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/: revised for quote not found in page text",
+        "https://latent.space/p/lovable/: revised for \"go deeper if\" is 26 words, max 25",
+        "https://dev.to/mohammad_arbabazmi_c389b/gates-instead-of-code-review-an-agentic-sdlc-with-15-claude-code-agents-mhl: revised for 1 bullet(s) over 25 words",
+        "https://dev.to/tamizuddin/building-trust-in-coding-agents-a-practical-framework-for-evidence-backed-prs-453e: revised for 1 bullet(s) over 25 words"
+      ]
+    },
+    {
+      "summary": "judge · opus-5-5 · 1m 59s · 0.500M in · 0.012M out · 0 searches · 0 fetches",
+      "name": "judge",
+      "model": "claude-opus-5-5",
+      "startedAt": "2026-12-14T16:30:15.365Z",
+      "durationSeconds": 119.1,
+      "usage": {
+        "inputTokens": 499507,
+        "outputTokens": 12103,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": []
+    },
+    {
+      "summary": "store · code · 0s",
+      "name": "store",
+      "model": null,
+      "startedAt": "2026-12-14T16:32:14.473Z",
+      "durationSeconds": 0,
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": [
+        "62 added to memory",
+        "21 added to the 2026-12 pool as they passed (8 from explore)"
+      ]
+    }
+  ]
+}
