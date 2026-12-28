@@ -1,0 +1,175 @@
+{
+  "summary": "scan · ok · 1m 42s · 19 kept of 41 found · 1.485M in (0.266M cached) · 0.037M out · 25 searches · 0 fetches · quotas met",
+  "id": "2026-12-28T0857-scan",
+  "kind": "scan",
+  "status": "ok",
+  "startedAt": "2026-12-28T08:57:02.522Z",
+  "finishedAt": "2026-12-28T08:58:44.840Z",
+  "lookbackFrom": "2026-12-21T08:00:06.953Z",
+  "quotas": {
+    "met": true,
+    "shortfalls": []
+  },
+  "counts": {
+    "fromSeeds": 26,
+    "fromExplore": 15,
+    "unfetchable": 0,
+    "stale": 6,
+    "judged": 35,
+    "rejected": 16,
+    "kept": 19,
+    "errors": 0,
+    "skippedForLimit": 0
+  },
+  "explore": {
+    "queriesByTheme": {
+      "harness-design": [
+        "agent skills SKILL.md progressive disclosure design lessons December 2026",
+        "context engineering coding agent compaction tool design blog",
+        "Ralph loop agent loop structure fresh context per iteration repo",
+        "designing tools for AI agents MCP tool descriptions mistakes fixed",
+        "my agent harness setup what I changed this week skills hooks subagents December 2026"
+      ],
+      "verification": [
+        "Claude Code hooks stop hook run tests before finishing screenshot verification",
+        "agent evidence-based pull request description screenshots test output reviewer trust AGENTS.md",
+        "mutation testing to check AI agent generated tests",
+        "Hacker News Show HN verify coding agent output browser end-to-end self-check loop",
+        "agent verification separate verifier PASS FAIL UNKNOWN evidence acceptance criteria write-up December 2026"
+      ],
+      "lighter-review": [
+        "stacked small PRs coding agent make review cheaper",
+        "agent PR evidence acceptance criteria reviewer checklist blog",
+        "second-model code review agent setup my workflow Claude Code Codex review loop",
+        "plan before code approve plan not diff agentic coding workflow",
+        "reviewing agent-written code what I changed this week review process post December 2026"
+      ],
+      "non-engineers": [
+        "AI agent workflow for sales ops team non-technical how we built December 2026",
+        "Claude Code for non-engineers marketing team setup CLAUDE.md folder",
+        "customer support agent runbook constraints structured output evals ops team lessons",
+        "designer agent skills Figma brand guidelines agent workflow repo",
+        "reddit non-developer built agent workflow for my team what broke what I changed"
+      ],
+      "real-setups": [
+        "my AGENTS.md rewrite after agent kept failing, postmortem December 2026",
+        "how I run multiple coding agents in parallel worktrees setup lessons",
+        "year in review 2026 agentic coding setup skills hooks what I changed",
+        "dev.to my Claude Code subagents skills setup walkthrough mistakes",
+        "I let an agent run my repo for a month: what went wrong, lessons, guardrails I added"
+      ]
+    },
+    "retries": 0,
+    "weakestTheme": "non-engineers"
+  },
+  "totals": {
+    "inputTokens": 834518,
+    "outputTokens": 36976,
+    "cacheWriteTokens": 383812,
+    "cacheReadTokens": 266365,
+    "webSearches": 25,
+    "webFetches": 0
+  },
+  "warnings": [],
+  "errors": [],
+  "phases": [
+    {
+      "summary": "seed sweep · code · 5s",
+      "name": "seed sweep",
+      "model": null,
+      "startedAt": "2026-12-28T08:57:02.542Z",
+      "durationSeconds": 5.4,
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": [
+        "26 candidates from 23/23 seeds"
+      ]
+    },
+    {
+      "summary": "explore · sonnet-5-5 · 16s · 0.650M in (0.266M cached) · 0.006M out · 25 searches · 0 fetches",
+      "name": "explore",
+      "model": "claude-sonnet-5-5",
+      "startedAt": "2026-12-28T08:57:07.944Z",
+      "durationSeconds": 16.2,
+      "usage": {
+        "inputTokens": 38,
+        "outputTokens": 6500,
+        "cacheWriteTokens": 383812,
+        "cacheReadTokens": 266365,
+        "webSearches": 25,
+        "webFetches": 0
+      },
+      "notes": [
+        "0 retries"
+      ]
+    },
+    {
+      "summary": "summarise · sonnet-5-5 · 1m 21s · 0.462M in · 0.020M out · 0 searches · 0 fetches",
+      "name": "summarise",
+      "model": "claude-sonnet-5-5",
+      "startedAt": "2026-12-28T08:57:24.104Z",
+      "durationSeconds": 80.7,
+      "usage": {
+        "inputTokens": 461530,
+        "outputTokens": 20379,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": [
+        "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/: revised for idea is 36 words, max 35",
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/: revised for \"go deeper if\" is 28 words, max 25",
+        "https://www.langchain.com/blog/how-current-models-misbehave: revised for idea is 36 words, max 35",
+        "https://simonwillison.net/2026/Dec/21/claude-5-6/: revised for quote is 27 words, max 25",
+        "https://latent.space/p/openai-agentic-modes/: revised for idea is 37 words, max 35",
+        "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/: page text truncated",
+        "https://github.com/bromso/figma-design-skills: revised for 1 bullet(s) over 25 words; \"go deeper if\" is 26 words, max 25",
+        "https://github.com/bromso/figma-design-skills: revised for 1 bullet(s) over 25 words",
+        "https://github.com/schuyler/corvidae/pull/1438: revised for 1 bullet(s) over 25 words",
+        "https://github.com/dcrjodle/agent-harness/pull/2: revised for quote not found in page text"
+      ]
+    },
+    {
+      "summary": "judge · opus-5-5 · 1m 21s · 0.373M in · 0.010M out · 0 searches · 0 fetches",
+      "name": "judge",
+      "model": "claude-opus-5-5",
+      "startedAt": "2026-12-28T08:57:24.104Z",
+      "durationSeconds": 80.7,
+      "usage": {
+        "inputTokens": 372950,
+        "outputTokens": 10097,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": []
+    },
+    {
+      "summary": "store · code · 0s",
+      "name": "store",
+      "model": null,
+      "startedAt": "2026-12-28T08:58:44.838Z",
+      "durationSeconds": 0,
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 0,
+        "webSearches": 0,
+        "webFetches": 0
+      },
+      "notes": [
+        "41 added to memory",
+        "19 added to the 2026-12 pool as they passed (11 from explore)"
+      ]
+    }
+  ]
+}
